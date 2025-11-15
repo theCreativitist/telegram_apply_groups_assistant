@@ -1,0 +1,25 @@
+{
+  "name": "demo",
+  "messages": [
+    {
+      "id": 1,
+      "date": "2023-01-01",
+      "from": "Alice",
+      "reply_to_message_id": null,
+      "text": "hello"
+    },
+    {
+      "id": 2,
+      "date": "2023-01-02",
+      "from": "Bob",
+      "reply_to_message_id": 1,
+      "text": [
+        {
+          "type": "plain",
+          "text": "hi "
+        },
+        "there"
+      ]
+    }
+  ]
+}

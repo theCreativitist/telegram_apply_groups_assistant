@@ -20,6 +20,4 @@ result.json
 
 result2.json
 
-scholarship_info_perplexity.csv
-
-scholarship_info.csv
+scholarship_info*.csv
